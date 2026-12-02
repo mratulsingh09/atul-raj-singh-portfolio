@@ -1,0 +1,43 @@
+:root {
+  /* Core Surfaces */
+  --bg-obsidian: #050204;
+  --bg-maroon-deep: #130409;
+  --bg-maroon-mid: #230610;
+  --bg-glass: rgba(18, 7, 11, 0.68);
+  --bg-glass-strong: rgba(24, 9, 14, 0.85);
+  --bg-glass-hover: rgba(36, 11, 18, 0.82);
+
+  /* Accent & Neon Palette */
+  --crimson: #ff1e42;
+  --crimson-bright: #ff3558;
+  --neon-pink: #ff2e7e;
+  --crimson-soft: rgba(255, 30, 66, 0.16);
+  --crimson-glow: rgba(255, 30, 66, 0.45);
+  --pink-glow: rgba(255, 46, 126, 0.32);
+
+  /* Text Colors */
+  --text-primary: #f8f5f6;
+  --text-secondary: #b9adb2;
+  --text-muted: #7f7077;
+
+  /* Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-crimson: rgba(255, 30, 66, 0.28);
+  --border-crimson-strong: rgba(255, 46, 126, 0.55);
+
+  /* Typography */
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Layout */
+  --container-max: 1200px;
+  --section-pad: clamp(4.5rem, 8vw, 7rem);
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 9999px;
+
+  /* Transitions */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+}
