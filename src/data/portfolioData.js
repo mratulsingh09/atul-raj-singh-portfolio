@@ -56,9 +56,14 @@ export const PRELOADER_DATA = {
 
 export const STATS_DATA = [
   {
-    value: '06',
+    value: '08',
     suffix: '+',
     label: 'PROJECTS BUILT',
+  },
+  {
+    value: '28',
+    suffix: '+',
+    label: 'MERGED OPEN-SOURCE PRs',
   },
   {
     value: '8.5',
@@ -187,6 +192,46 @@ export const PROJECTS_DATA = [
     ],
     githubUrl: 'https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future',
     liveDemoUrl: 'https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future',
+    isPlaceholderLinks: false,
+    previewType: 'data',
+  },
+  {
+    id: 'nyayasearch',
+    number: '07',
+    featured: false,
+    title: 'NyayaSearch',
+    category: 'RAG & LEGAL TECH',
+    subtitle: 'Indian Supreme Court RAG Explorer',
+    description:
+      'A Retrieval-Augmented Generation (RAG) research assistant for searching Indian Supreme Court judgments with cited source cases, powered by vector search and LLMs.',
+    techStack: ['FastAPI', 'ChromaDB', 'Ollama', 'Google Gemini', 'React', 'Supabase'],
+    highlights: [
+      'Semantic vector search over Supreme Court judgments with ChromaDB',
+      'Grounded, source-cited answers via Ollama and Google Gemini',
+      'Full-stack React frontend backed by FastAPI and Supabase',
+    ],
+    githubUrl: 'https://github.com/mratulsingh09/nyayasearch',
+    liveDemoUrl: 'https://github.com/mratulsingh09/nyayasearch',
+    isPlaceholderLinks: false,
+    previewType: 'ai',
+  },
+  {
+    id: 'sentinelapi',
+    number: '08',
+    featured: false,
+    title: 'SentinelAPI',
+    category: 'API SECURITY & REAL-TIME',
+    subtitle: 'API Rate-Limiter & Threat Detector',
+    description:
+      'An intelligent API rate-limiter, threat detector, and real-time traffic simulator with live monitoring dashboards built for exploring API security patterns.',
+    techStack: ['Node.js', 'Express', 'Socket.IO', 'SQLite', 'React', 'Tailwind'],
+    highlights: [
+      'Real-time traffic simulation and live threat alerts via Socket.IO',
+      'Adaptive rate-limiting rules with persistent SQLite logging',
+      'Interactive React + Tailwind monitoring dashboard',
+    ],
+    githubUrl: 'https://github.com/mratulsingh09/sentinelapi',
+    liveDemoUrl: 'https://github.com/mratulsingh09/sentinelapi',
     isPlaceholderLinks: false,
     previewType: 'data',
   },
