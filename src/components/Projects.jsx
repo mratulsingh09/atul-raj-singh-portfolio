@@ -228,7 +228,7 @@ export default function Projects() {
                     target="_blank"
                     rel="noreferrer"
                     className="btn-secondary project-card__btn"
-                    title="Editable GitHub repository placeholder in src/data/portfolioData.js"
+                    title={`View ${project.title} on GitHub`}
                   >
                     <GitHubIcon size={15} />
                     <span>GITHUB</span>
@@ -240,7 +240,7 @@ export default function Projects() {
                     rel="noreferrer"
                     className="project-card__ext-link"
                     aria-label={`Open ${project.title} live demo URL`}
-                    title="Editable Live Demo placeholder in src/data/portfolioData.js"
+                    title={`Open ${project.title} link`}
                   >
                     <ExternalLink size={16} />
                   </a>

@@ -1,9 +1,8 @@
 /**
  * Central Portfolio Data Configuration
  * ---------------------------------------------------------------------------
- * Populated with Atul Raj Singh's official resume details and profile portrait.
- * GitHub, LinkedIn, and external project deployment links remain editable
- * placeholders until you add your exact URLs.
+ * Populated with Atul Raj Singh's official resume details, profile portrait,
+ * GitHub repositories, and LinkedIn profile.
  */
 
 export const PROFILE_DATA = {
@@ -89,9 +88,9 @@ export const PROJECTS_DATA = [
       'End-to-end trip booking & database persistence workflow',
       'Responsive desktop, tablet, and mobile layout built for seamless browsing',
     ],
-    githubUrl: 'https://github.com/your-github-username/travelogix',
-    liveDemoUrl: 'https://your-travelogix-demo.example.com',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09',
+    liveDemoUrl: 'https://github.com/mratulsingh09',
+    isPlaceholderLinks: false,
     previewType: 'travelogix',
   },
   {
@@ -109,9 +108,9 @@ export const PROJECTS_DATA = [
       'Dual-model emotion classification using FERPlus & Vision Transformer ONNX weights',
       'Unified single-pipeline inference optimized for live webcam streams',
     ],
-    githubUrl: 'https://github.com/your-github-username/face-reaction',
-    liveDemoUrl: 'https://github.com/your-github-username/face-reaction',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09/face-reaction',
+    liveDemoUrl: 'https://github.com/mratulsingh09/face-reaction',
+    isPlaceholderLinks: false,
     previewType: 'vision',
   },
   {
@@ -129,9 +128,9 @@ export const PROJECTS_DATA = [
       'Designed specifically for KL University academic workflows',
       'Active Chrome extension integration for KLU ERP timetable',
     ],
-    githubUrl: 'https://github.com/your-github-username/klu-academic-timetable',
-    liveDemoUrl: 'https://github.com/your-github-username/klu-academic-timetable',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09/Klu-Academic-time-table',
+    liveDemoUrl: 'https://github.com/mratulsingh09/Klu-Academic-time-table',
+    isPlaceholderLinks: false,
     previewType: 'timetable',
   },
   {
@@ -148,9 +147,9 @@ export const PROJECTS_DATA = [
       'Modular Python architecture focused on AI capabilities',
       'Structured for API-driven inference and extensibility',
     ],
-    githubUrl: 'https://github.com/your-github-username/procpulse-ai',
-    liveDemoUrl: 'https://github.com/your-github-username/procpulse-ai',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09/procpulse-ai',
+    liveDemoUrl: 'https://github.com/mratulsingh09/procpulse-ai',
+    isPlaceholderLinks: false,
     previewType: 'ai',
   },
   {
@@ -167,9 +166,9 @@ export const PROJECTS_DATA = [
       'Clean recipient list handling and single-compose workflow',
       'Lightweight browser interface for fast outreach',
     ],
-    githubUrl: 'https://github.com/your-github-username/pro-mailer',
-    liveDemoUrl: 'https://github.com/your-github-username/pro-mailer',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09/Pro-mailer',
+    liveDemoUrl: 'https://github.com/mratulsingh09/Pro-mailer',
+    isPlaceholderLinks: false,
     previewType: 'mailer',
   },
   {
@@ -186,9 +185,9 @@ export const PROJECTS_DATA = [
       'Clean dark-themed responsive UI layout',
       'Structured sections highlighting data organization workflows',
     ],
-    githubUrl: 'https://github.com/your-github-username/dataforge',
-    liveDemoUrl: 'https://github.com/your-github-username/dataforge',
-    isPlaceholderLinks: true,
+    githubUrl: 'https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future',
+    liveDemoUrl: 'https://github.com/mratulsingh09/DataForge-Forge-Your-Data-Future',
+    isPlaceholderLinks: false,
     previewType: 'data',
   },
 ];
@@ -297,8 +296,8 @@ export const CONTACT_DATA = {
   phone: '+91 8581915164',
   githubUrl: 'https://github.com/mratulsingh09',
   githubLabel: 'github.com/mratulsingh09',
-  linkedinUrl: 'https://linkedin.com/in/mratulsingh09',
-  linkedinLabel: 'linkedin.com/in/mratulsingh09',
+  linkedinUrl: 'https://www.linkedin.com/in/atul-raj-singh/',
+  linkedinLabel: 'linkedin.com/in/atul-raj-singh',
   location: 'KL University • India',
   availability: 'Open to Software Engineering Internships & Full Stack Projects',
 };
