@@ -5,6 +5,7 @@ import './Navbar.css';
 
 const NAV_LINKS = [
   { id: 'projects', label: 'PROJECTS' },
+  { id: 'github', label: 'GITHUB' },
   { id: 'about', label: 'ABOUT' },
   { id: 'experience', label: 'EXPERIENCE' },
   { id: 'education', label: 'EDUCATION' },

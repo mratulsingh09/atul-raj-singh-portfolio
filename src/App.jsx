@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import StatsStrip from './components/StatsStrip';
 import Projects from './components/Projects';
+import GitHubSection from './components/GitHubSection';
 import About from './components/About';
 import Experience from './components/Experience';
 import Education from './components/Education';
@@ -31,6 +32,7 @@ export default function App() {
           <Hero />
           <StatsStrip />
           <Projects />
+          <GitHubSection />
           <About />
           <Experience />
           <Education />
